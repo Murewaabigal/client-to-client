@@ -1,0 +1,8 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": [],
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.defaultProfile.osx": "",
+    "terminal.integrated.defaultProfile.linux": "",
+    "python.defaultInterpreterPath": "C:\\Users\\FAITH MUREWA\\AppData\\Local\\Programs\\Python\\Python310\\python.exe"
+}
